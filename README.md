@@ -20,6 +20,9 @@ This is App was created with support of AI.
 📱 **Responsive Layout** - Maximized vertical space for comfortable writing  
 
 ## Screenshots
+![Screen](https://github.com/fabiandariusz/notes-app/blob/main/public/screen01.png)
+![Screen02](public/Screen02.png)
+![Screen03](public/Screen03.png)
 
 ### Main Interface
 The app features a toggleable sidebar with note list on the left and a spacious editor on the right.
